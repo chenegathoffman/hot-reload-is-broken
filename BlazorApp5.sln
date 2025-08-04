@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazorApp5", "BlazorApp5\Bl
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazorApp5.Client", "BlazorApp5.Client\BlazorApp5.Client.csproj", "{3A728C96-8D58-4F2C-904F-24A97EE8423E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApplication1", "WebApplication1\WebApplication1.csproj", "{983EB8B3-F8D5-4DEB-96A3-543A28583BC6}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{3A728C96-8D58-4F2C-904F-24A97EE8423E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3A728C96-8D58-4F2C-904F-24A97EE8423E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3A728C96-8D58-4F2C-904F-24A97EE8423E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{983EB8B3-F8D5-4DEB-96A3-543A28583BC6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{983EB8B3-F8D5-4DEB-96A3-543A28583BC6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{983EB8B3-F8D5-4DEB-96A3-543A28583BC6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{983EB8B3-F8D5-4DEB-96A3-543A28583BC6}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
